@@ -1,7 +1,7 @@
 
 import { createRouter, createWebHistory } from 'vue-router'
 
-const Home = () => import('@/views/Home.vue')
+const LandingPage = () => import('@/views/LandingPage.vue')
 const Tentang = () => import('@/views/Tentang.vue')
 const Daftar = () => import('@/views/Daftar.vue')
 const Login = () => import('@/views/Login.vue')
@@ -12,8 +12,8 @@ const FormContact = () => import('@/views/FormContact.vue')
 const routes = [
     {
         path: "/",
-        name: "Home",
-        component: Home,
+        name: "LandingPage",
+        component: LandingPage,
         children: [
             {
                 path: "tentang",

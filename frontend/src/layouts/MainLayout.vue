@@ -52,21 +52,19 @@ onBeforeUnmount(() => {
 <template>
   <nav ref="navbarContainer" class="navbar navbar-expand-lg navbar-dark shadow-lg fixed-top" id="navbar">
     <div class="container">
-      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <router-link to="/" class="navbar-brand d-flex align-items-center gap-2">
         <img
           src="../assets/Images/logo.png"
-          alt="logo"
-          style="width: 40px; height: 40px"
+          alt="LaporGan Logo"
+          style="width: 40px; height: 40px; object-fit: contain;"
         />
-        <router-link
-          to="/"
-          class="text-decoration-none text-light fw-bold fst-italic d-flex flex-column flex-lg-row"
-          style="line-height: 1.2"
+        <span
+          class="text-light fw-bold fs-4 tracking-tight"
+          style="font-family: 'Poppins', sans-serif; line-height: 1;"
         >
-          <span class="me-lg-1">Pengaduan</span>
-          <span>Masyarakat</span>
-        </router-link>
-      </a>
+          LaporGan
+        </span>
+      </router-link>
 
       <!-- Toggle button manual -->
       <button
